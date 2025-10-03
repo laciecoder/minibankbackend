@@ -1,3 +1,7 @@
+#For DB connection
+Just connect your postgresql database using application.properties file by entering the database url and owner name and password, it will create schema accordingly. 
+ 
+ 
  # 🏦 MiniBank - Banking Application Backend
 
 A comprehensive Spring Boot banking application that provides essential banking operations including customer management, account creation, and transaction processing with complete test coverage.
